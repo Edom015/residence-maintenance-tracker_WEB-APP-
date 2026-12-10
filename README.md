@@ -40,6 +40,6 @@ Python (Flask), PostgreSQL, HTML/CSS
 ![Menu](screenshot-menu.png)
 ![Rooms](screenshot-rooms.png)
 ![Objects](screenshot-objects.png)
-![problems](screenshot-problems.png)
+![problems](screenshot-issues.png)
 ![Issue reported](screenshot-report-sent.png)
 ![Invalid login](screenshot-invalid-logins.png)
